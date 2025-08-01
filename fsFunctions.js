@@ -5,7 +5,7 @@ const writeFileFunc = (path, data) => {
     if (err) {
       console.log(err.message)
     } else {
-      console.log('file saved ')
+      console.log('file written successfully ')
     }
   })
 }
@@ -15,7 +15,7 @@ const appendFileFunction = (path, data) => {
     if (err) {
       console.log(err.message)
     } else {
-      console.log('appended')
+      console.log('file appended successfully')
     }
   })
 }

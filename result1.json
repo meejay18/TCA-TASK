@@ -78,5 +78,29 @@
     "secondNameScore": 88,
     "average": 51,
     "message": "There is potential, keep trying"
+  },
+  {
+    "firstName": "gabriel",
+    "secondName": "blessing",
+    "firstNameScore": 61,
+    "secondNameScore": 32,
+    "average": 46.5,
+    "message": "There is potential, keep trying"
+  },
+  {
+    "firstName": "gabriel",
+    "secondName": "blessing",
+    "firstNameScore": 40,
+    "secondNameScore": 49,
+    "average": 44.5,
+    "message": "There is potential, keep trying"
+  },
+  {
+    "firstName": "gabriel",
+    "secondName": "blessing",
+    "firstNameScore": 69,
+    "secondNameScore": 64,
+    "average": 66.5,
+    "message": "You both are a great match"
   }
 ]

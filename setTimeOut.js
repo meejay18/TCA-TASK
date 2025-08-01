@@ -5,9 +5,9 @@ const simulationText = () => {
         setTimeout(() => {
           console.log('Generating result')
           resolve()
-        }, 3000)
+        }, 6000)
         console.log('Analyzing hearts')
-      }, 2000)
+      }, 3000)
       console.log('Calculating Compatibility')
     }, 1000)
   })

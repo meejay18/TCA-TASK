@@ -18,7 +18,6 @@ const server = http.createServer((req, res) => {
 
     req.on('end', async () => {
       const data = JSON.parse(body)
-      console.log(data)
 
       const { firstName, secondName } = data
 
