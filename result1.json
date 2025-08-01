@@ -1,0 +1,82 @@
+[
+  {
+    "firstName": "samuel",
+    "secondName": "chidinma",
+    "firstNameScore": 75,
+    "secondNameScore": 0,
+    "average": 37.5,
+    "message": "There is potential, keep trying"
+  },
+  {
+    "firstName": "richard",
+    "secondName": "bisi",
+    "firstNameScore": 6,
+    "secondNameScore": 1,
+    "average": 3.5,
+    "message": "Uh oh.. Maybe stay friends"
+  },
+  {
+    "firstName": "richard",
+    "secondName": "bisi",
+    "firstNameScore": 3,
+    "secondNameScore": 61,
+    "average": 32,
+    "message": "There is potential, keep trying"
+  },
+  {
+    "firstName": "richard",
+    "secondName": "bisi",
+    "firstNameScore": 88,
+    "secondNameScore": 40,
+    "average": 64,
+    "message": "You both are a great match"
+  },
+  {
+    "firstName": "richard",
+    "secondName": "bisi",
+    "firstNameScore": 79,
+    "secondNameScore": 48,
+    "average": 63.5,
+    "message": "You both are a great match"
+  },
+  {
+    "firstName": "richard",
+    "secondName": "bisi",
+    "firstNameScore": 98,
+    "secondNameScore": 5,
+    "average": 51.5,
+    "message": "There is potential, keep trying"
+  },
+  {
+    "firstName": "richard",
+    "secondName": "bisi",
+    "firstNameScore": 39,
+    "secondNameScore": 19,
+    "average": 29,
+    "message": "Uh oh.. Maybe stay friends"
+  },
+  {
+    "firstName": "richard",
+    "secondName": "bisi",
+    "firstNameScore": 26,
+    "secondNameScore": 40,
+    "average": 33,
+    "message": "There is potential, keep trying"
+  },
+  {
+    "firstName": "richard",
+    "secondName": "bisi",
+    "firstNameScore": 88,
+    "secondNameScore": 20,
+    "average": 54,
+    "message": "There is potential, keep trying"
+  },
+  {
+    "firstName": "samuel",
+    "secondName": "gift",
+    "firstNameScore": 14,
+    "secondNameScore": 88,
+    "average": 51,
+    "message": "There is potential, keep trying"
+  }
+]
